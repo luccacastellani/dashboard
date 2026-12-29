@@ -13,6 +13,7 @@
     <link rel="stylesheet" href="desempenho.css">
     <link rel="stylesheet" href="cronograma.css">
     <link rel="stylesheet" href="assistente.css">
+    <link rel="stylesheet" href="artefatos.css">
     <!-- Só vale em tela estreita (celular). O desktop não é tocado. -->
     <link rel="stylesheet" href="mobile.css">
     <meta name="apple-mobile-web-app-title" content="Dashboard">
@@ -114,6 +115,10 @@
                     </span>
                     <span class="gmail-go" aria-hidden="true">→</span>
                 </a>
+
+                <!-- Páginas de estudo feitas no Claude (a lista fica em artefatos.js) -->
+                <h3 class="overview-heading">Estudos no Claude</h3>
+                <div id="artefatos-lista" class="art-grade"></div>
 
                 <h3 class="overview-heading">Sua semana</h3>
                 <div id="overview-week" class="week-strip week-strip-compact"></div>
@@ -586,6 +591,7 @@
         </button>
     </nav>
 
+    <script src="artefatos.js"></script>
     <script src="google-ui.js"></script>
 </body>
 </html>

@@ -1,0 +1,19 @@
+/* ==========================================================
+   ARTEFATOS — "Estudos no Claude", no Início
+   O cartão é o mesmo do Gmail (google-style.css), em grade.
+   ========================================================== */
+
+.art-grade {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    gap: 0.6rem;
+}
+
+.art-card { margin-top: 0; }
+
+.art-icone {
+    background: var(--primary);
+    color: var(--primary-text);
+    font-size: 0.78rem;
+    font-weight: 700;
+}
